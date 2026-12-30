@@ -95,7 +95,10 @@
       border-radius: 28px;
       font-weight: 600;
       font-size: .98rem;
+      line-height: 1.25;
       text-decoration: none;
+      white-space: nowrap;
+      overflow: visible;
       transition: transform .2s, box-shadow .2s, filter .2s;
     }
 
@@ -122,24 +125,50 @@
       box-shadow: 0 4px 14px rgba(124, 58, 237, .35);
     }
 
+    .btn-vk {
+      background: linear-gradient(135deg, #2688EB, #0077FF);
+      color: #fff;
+      box-shadow: 0 4px 14px rgba(0, 119, 255, .35);
+    }
+
     .channels {
       display: flex;
       flex-direction: column;
       gap: 12px;
     }
 
-    @media (min-width: 520px) {
-      .channels {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 12px;
-      }
-    }
-
     footer {
       margin-top: 24px;
       color: var(--text-muted);
       font-size: .85rem;
+      line-height: 1.5;
+    }
+
+    .signature {
+      white-space: nowrap;
+    }
+
+    footer a {
+      color: var(--accent-light);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 380px) {
+      .card {
+        padding: 32px 18px 24px;
+      }
+
+      .btn {
+        padding: 12px 14px;
+      }
+
+      .signature {
+        font-size: .78rem;
+      }
     }
   </style>
 </head>
@@ -152,9 +181,13 @@
       <div class="channels">
         <a class="btn btn-tg" href="https://t.me/F1H_journalist">Telegram · Synth Labs</a>
         <a class="btn btn-max" href="https://max.ru/channel_SynthLabs">MAX · Synth Labs</a>
+        <a class="btn btn-vk" href="https://vk.ru/journalistpro">VK · Synth Labs</a>
       </div>
     </div>
-    <footer>© 2026 ◆ Synth Labs</footer>
+    <footer>
+      <div>© 2026</div>
+      <div class="signature">◆ Synth Labs · <a href="https://t.me/F1H_journalist">Telegram</a> | <a href="https://max.ru/channel_SynthLabs">MAX</a> | <a href="https://vk.ru/journalistpro">VK</a></div>
+    </footer>
   </main>
 </body>
 </html>
