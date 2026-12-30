@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://antonovvladimirchebara-debug.github.io/f1h-journalist/sitemap.xml
